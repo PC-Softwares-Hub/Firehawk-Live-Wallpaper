@@ -1,0 +1,7 @@
+{
+    "version":  "1.0.1.0",
+    "isPaidRelease":  false,
+    "downloadUrl":  "https://github.com/PC-Softwares-Hub/Firehawk-Live-Wallpaper/releases/download/v1.0.1.0/Firehawk.Live.Wallpaper.exe",
+    "sha256":  "113F0E04BF7DEEAACAC2F68AD9ABFD32656DF38A15E0AB26A1E5714550F2CA63",
+    "releaseNotes":  "Standalone release with online GitHub auto-updater."
+}
