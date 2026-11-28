@@ -1,7 +1,7 @@
 {
-    "version":  "1.0.1.0",
-    "isPaidRelease":  false,
-    "downloadUrl":  "https://github.com/PC-Softwares-Hub/Firehawk-Live-Wallpaper/releases/download/v1.0.1.0/Firehawk.Live.Wallpaper.exe",
-    "sha256":  "113F0E04BF7DEEAACAC2F68AD9ABFD32656DF38A15E0AB26A1E5714550F2CA63",
-    "releaseNotes":  "Standalone release with online GitHub auto-updater."
+  "version": "1.0.1.0",
+  "isPaidRelease": true,
+  "downloadUrl": "https://github.com/PC-Softwares-Hub/Firehawk-Live-Wallpaper/releases/download/v1.0.1.0/Firehawk.Live.Wallpaper.exe",
+  "sha256": "ACCB42AE8D91C78F10C963FDDCF36716F1C11D670401B5BF53530238EC852AC9",
+  "releaseNotes": "Standalone paid release with online license verification and GitHub auto-updater."
 }
