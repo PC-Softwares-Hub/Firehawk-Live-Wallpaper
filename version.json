@@ -1,8 +1,8 @@
 {
-  "version": "1.0.1.2",
+  "version": "1.0.1.3",
   "isPaidRelease": true,
   "mandatory": true,
-  "downloadUrl": "https://github.com/PC-Softwares-Hub/Firehawk-Live-Wallpaper/releases/download/v1.0.1.2/Firehawk.Live.Wallpaper.exe",
-  "sha256": "4C4F7C19E41CB19ACDE4CA74BBBF9F1B552F306460721BD98B70360F73D30F3D",
-  "releaseNotes": "Required update with clean progress UI."
+  "downloadUrl": "https://github.com/PC-Softwares-Hub/Firehawk-Live-Wallpaper/releases/download/v1.0.1.3/Firehawk.Live.Wallpaper.exe",
+  "sha256": "443955E796EDF914F794DCE778322D2F15A9FA9DD2C25DCA70C614233BB1D976",
+  "releaseNotes": "Instant desktop resume on Win+D/Show Desktop and reliable GPU pause behind focused popups."
 }
